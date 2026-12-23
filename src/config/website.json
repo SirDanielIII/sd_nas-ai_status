@@ -1,0 +1,165 @@
+{
+  "themes": {
+    "dark": {
+      "background1": "#121212",
+      "background2": "#191d28",
+      "text": "#edf0f7",
+      "header": "@background1",
+      "line": "#485269",
+      "muted": "#b8c2d6",
+      "accent-ink": "#ff8fb8",
+      "positive-ink": "#7ae6ae",
+      "positive-bg": "#19372a",
+      "positive-line": "#428761",
+      "warning-ink": "#f5d38f",
+      "warning-bg": "#382e1c",
+      "warning-line": "#937238",
+      "unknown-ink": "#c8d2e8",
+      "unknown-bg": "#2c3449",
+      "unknown-line": "#65738f",
+      "negative-ink": "#ffb5c5",
+      "negative-bg": "#44242e",
+      "negative-line": "#a45c70",
+      "focus": "#8cd4ff",
+      "control-bg": "#263a54",
+      "control-ink": "#d2ecff",
+      "footer-bg": "@background1",
+      "brand-bg": "#241118",
+      "brand-line": "#8d3162",
+      "card-shadow": "#0a172209",
+      "cookie-shadow": "#00000024",
+      "skip-bg": "#005b9f",
+      "skip-ink": "#ffffff",
+      "selection-bg": "#a71649",
+      "selection-ink": "#ffffff",
+      "surface-card": "#252c40"
+    },
+    "light": {
+      "background1": "#eaf0f6",
+      "background2": "#ffffff",
+      "text": "#142033",
+      "header": "@background2",
+      "line": "#b3c0d0",
+      "muted": "#42516a",
+      "accent-ink": "#ad164c",
+      "positive-ink": "#145534",
+      "positive-bg": "#e1f4e8",
+      "positive-line": "#6da684",
+      "warning-ink": "#704400",
+      "warning-bg": "#fff0cf",
+      "warning-line": "#b08b3e",
+      "unknown-ink": "#384b68",
+      "unknown-bg": "#e9eef6",
+      "unknown-line": "#8a9dbb",
+      "negative-ink": "#9d1638",
+      "negative-bg": "#ffe5ec",
+      "negative-line": "#c17a8e",
+      "focus": "#005b9f",
+      "control-bg": "#173d62",
+      "control-ink": "#ffffff",
+      "footer-bg": "@background1",
+      "brand-bg": "#feebf2",
+      "brand-line": "#cd73a0",
+      "card-shadow": "#0a172209",
+      "cookie-shadow": "#00000024",
+      "skip-bg": "#005b9f",
+      "skip-ink": "#ffffff",
+      "selection-bg": "#a71649",
+      "selection-ink": "#ffffff",
+      "surface-card": "@background2"
+    }
+  },
+  "cards": {
+    "desktop": {
+      "title": "Desktop AI",
+      "subtitle": "NVIDIA RTX 5090",
+      "role": "Primary",
+      "detailLabel": "Model",
+      "detail": "Qwen4-35B-A3B",
+      "icon": "gpu",
+      "colors": {
+        "accent": "#76b900",
+        "dark": {
+          "backgroundTint": "#2c393a",
+          "subtitle": "#b1e65d",
+          "iconBackground": "#2d3a3a",
+          "iconBorder": "#5f8635"
+        },
+        "light": {
+          "backgroundTint": "#f3f9e8",
+          "subtitle": "#365800",
+          "iconBackground": "#f1f8e6",
+          "iconBorder": "#95bd68"
+        }
+      }
+    },
+    "homelab": {
+      "title": "Homelab AI",
+      "subtitle": "Intel Arc B580",
+      "role": "Fallback",
+      "detailLabel": "Model",
+      "detail": "Bonsai 2 27B",
+      "icon": "gpu",
+      "colors": {
+        "accent": "#0071c5",
+        "dark": {
+          "backgroundTint": "#22324b",
+          "subtitle": "#8cd4ff",
+          "iconBackground": "#21334d",
+          "iconBorder": "#246297"
+        },
+        "light": {
+          "backgroundTint": "#ebf4fa",
+          "subtitle": "#005b9f",
+          "iconBackground": "#e6f1f9",
+          "iconBorder": "#5a99cb"
+        }
+      }
+    },
+    "gateway": {
+      "title": "LiteLLM Gateway",
+      "subtitle": "{origin}/v1/",
+      "role": "Gateway",
+      "detailLabel": "Protocol",
+      "detail": "OpenAI-compatible",
+      "icon": "gateway",
+      "colors": {
+        "accent": "#64748b",
+        "dark": {
+          "iconBackground": "#2b3348",
+          "iconBorder": "#56637a"
+        },
+        "light": {
+          "iconBackground": "#f0f1f3",
+          "iconBorder": "#8c9aae"
+        }
+      }
+    },
+    "routing": {
+      "title": "Automatic Routing",
+      "subtitle": "Backend Preference",
+      "role": "",
+      "detailLabel": "Order",
+      "detail": "Desktop → Homelab",
+      "description": "Preferred backend; this does not show where individual requests were sent.",
+      "icon": "route",
+      "statusLabels": {
+        "primary": "Desktop preferred",
+        "fallback": "Homelab fallback active",
+        "none": "No backend",
+        "unknown": "Unknown"
+      },
+      "colors": {
+        "subtitle": "@accent-ink",
+        "dark": {
+          "iconBackground": "#3b364c",
+          "iconBorder": "#a47191"
+        },
+        "light": {
+          "iconBackground": "#f7e8ed",
+          "iconBorder": "#b06b8e"
+        }
+      }
+    }
+  }
+}

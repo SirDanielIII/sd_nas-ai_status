@@ -1,0 +1,9 @@
+{
+  "both-online": {"healthy_endpoints":[{"model_id":"example-desktop","model":"openai/qwen4-35b"},{"model_id":"example-homelab","model":"openai/bonsai-27b"}],"unhealthy_endpoints":[],"healthy_count":2,"unhealthy_count":0},
+  "fallback": {"healthy_endpoints":[{"model_id":"example-homelab"}],"unhealthy_endpoints":[{"model_id":"example-desktop","exception_status":503}],"healthy_count":1,"unhealthy_count":1},
+  "desktop-only": {"healthy_endpoints":[{"model_id":"example-desktop"}],"unhealthy_endpoints":[{"model_id":"example-homelab","exception_status":503}]},
+  "both-offline": {"healthy_endpoints":[],"unhealthy_endpoints":[{"model_id":"example-desktop","exception_status":503},{"model_id":"example-homelab","exception_status":503}]},
+  "counts-only": {"healthy_endpoints":[{"model":"SD_NAS-example-desktop"},{"model":"SD_NAS-example-homelab"}],"unhealthy_endpoints":[],"healthy_count":2,"unhealthy_count":0},
+  "all-models-online": {"healthy_endpoints":[{"model":"SD_NAS-example-auto","model_id":"example-desktop"},{"model":"SD_NAS-example-auto","model_id":"example-homelab"},{"model":"SD_NAS-example-desktop"},{"model":"SD_NAS-example-homelab"}],"unhealthy_endpoints":[]},
+  "contradictory": {"healthy_endpoints":[{"model_id":"example-desktop"},{"model_id":"example-homelab"}],"unhealthy_endpoints":[{"model_id":"example-desktop","exception_status":503}]}
+}

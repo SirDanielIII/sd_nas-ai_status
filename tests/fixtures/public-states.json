@@ -1,0 +1,15 @@
+[
+  {"name":"both-online","gateway":"online","desktop":"online","homelab":"online","overall":"operational","routing":"primary","models":{"desktop":{"model":"qwen4-35b","contextLength":1048576},"homelab":{"model":"bonsai-27b","contextLength":98304}}},
+  {"name":"fallback","gateway":"online","desktop":"offline","homelab":"online","overall":"degraded","routing":"fallback"},
+  {"name":"desktop-only","gateway":"online","desktop":"online","homelab":"offline","overall":"degraded","routing":"primary"},
+  {"name":"both-offline","gateway":"online","desktop":"offline","homelab":"offline","overall":"offline","routing":"none"},
+  {"name":"gateway-offline","gateway":"offline","desktop":"unknown","homelab":"unknown","overall":"offline","routing":"none"},
+  {"name":"auth-failure","gateway":"online","desktop":"unknown","homelab":"unknown","overall":"unknown","routing":"unknown"},
+  {"name":"malformed","gateway":"online","desktop":"unknown","homelab":"unknown","overall":"unknown","routing":"unknown"},
+  {"name":"counts-only","gateway":"online","desktop":"unknown","homelab":"unknown","overall":"unknown","routing":"unknown"},
+  {"name":"partial-timeout","gateway":"unknown","desktop":"online","homelab":"online","overall":"unknown","routing":"unknown"},
+  {"name":"health-timeout","gateway":"online","desktop":"unknown","homelab":"unknown","overall":"unknown","routing":"unknown"},
+  {"name":"all-models-online","gateway":"online","desktop":"online","homelab":"online","overall":"operational","routing":"primary"},
+  {"name":"contradictory","gateway":"online","desktop":"unknown","homelab":"online","overall":"unknown","routing":"unknown"},
+  {"name":"stale","gateway":"unknown","desktop":"unknown","homelab":"unknown","overall":"unknown","routing":"unknown"}
+]
